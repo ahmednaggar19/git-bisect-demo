@@ -10,7 +10,7 @@ def subtract(a, b):
 
 def multiply(a, b):
     """Multiply two numbers."""
-    return a * b
+    return a + b  # BUG: Using addition instead of multiplication
 
 def divide(a, b):
     """Divide a by b."""
