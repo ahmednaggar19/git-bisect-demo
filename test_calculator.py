@@ -1,6 +1,6 @@
 """Unit tests for calculator module."""
 
-from calculator import add, subtract, multiply
+from calculator import add, subtract, multiply, divide
 
 
 def test_add():
@@ -21,8 +21,15 @@ def test_multiply():
     assert multiply(-2, 3) == -6
 
 
+def test_divide():
+    assert divide(10, 2) == 5
+    assert divide(9, 3) == 3
+    assert divide(-6, 2) == -3
+
+
 if __name__ == "__main__":
     test_add()
     test_subtract()
     test_multiply()
+    test_divide()
     print("All tests passed!")
