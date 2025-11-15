@@ -14,7 +14,7 @@ A simple calculator project to demonstrate `git bisect`.
 ## Running Tests
 
 ```bash
-python test_calculator.py
+python3 test_calculator.py
 ```
 
 ## Git Bisect Demo
@@ -23,7 +23,7 @@ This repository contains a bug introduced in one of the commits. Use `git bisect
 
 ```bash
 git bisect start
-git bisect bad                    # Current commit is bad
-git bisect good <early-commit>    # An early commit that works
-git bisect run python test_calculator.py
+git bisect bad HEAD                # Current commit is bad
+git bisect good 4ed2de2            # First commit that works
+git bisect run python3 test_calculator.py
 ```
