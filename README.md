@@ -2,6 +2,15 @@
 
 A simple calculator project to demonstrate `git bisect`.
 
+## Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Power
+- Modulo
+
 ## Running Tests
 
 ```bash
